@@ -1,0 +1,2 @@
+date,time,avg_bar,min_bar,max_bar,sensor_v,rssi_dbm,status
+2026-12-28,00:00:00,0.815,0.804,0.827,0.772,-17,LOW
